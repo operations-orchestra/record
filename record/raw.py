@@ -9,6 +9,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any, Iterator, Optional, Protocol
 
+ROLE = "The one shape every source adapter hands over, and the contract every adapter keeps."
+
 
 @dataclass(frozen=True)
 class RawRecord:

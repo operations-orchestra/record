@@ -6,6 +6,8 @@ from typing import Optional
 
 from .raw import RawRecord
 
+ROLE = "A raw record after the anonymizer: names replaced by roles or removed, with counters."
+
 
 @dataclass(frozen=True)
 class Anonymized:

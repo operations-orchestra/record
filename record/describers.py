@@ -10,6 +10,8 @@ from typing import Protocol, runtime_checkable
 
 from .entry import Entry
 
+ROLE = "One readable line per Record entry, registered per source and type, with a fallback."
+
 _REGISTRY: dict[tuple[str, str], "Describer"] = {}
 
 
